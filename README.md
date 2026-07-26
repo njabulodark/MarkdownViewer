@@ -33,7 +33,7 @@ For more installation options and troubleshooting tips, see
 [installation](docs/tutorial/installation.md). For info on how to manage Electron versions in your apps, see
 [Electron versioning](docs/tutorial/electron-versioning.md).
 
-## Platform support
+## Platform support.
 
 Each Electron release provides binaries for macOS, Windows, and Linux.
 
