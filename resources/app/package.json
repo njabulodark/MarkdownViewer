@@ -1,0 +1,35 @@
+{
+  "name": "markdown-viewer",
+  "version": "1.0.0",
+  "description": "A clean Markdown viewer built with Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "keywords": ["markdown", "viewer", "electron"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "marked": "^18.0.3"
+  },
+  "devDependencies": {
+    "electron": "^42.0.1",
+    "electron-builder": "^26.8.1"
+  },
+  "build": {
+    "appId": "com.markdownviewer.app",
+    "productName": "Markdown Viewer",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*"
+    ],
+    "mac": {
+      "category": "public.app-category.productivity"
+    }
+  }
+}
